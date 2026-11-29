@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>AVENOR | API Library</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+  <script src="data/free-api-library.js" defer></script>
+<script src="js/bag.js" defer></script>
+<script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header id="banner">
+
+        <p>AVENOR</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="shop.html" aria-current="page">API Library</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main id="content" class="shop-page">
+
+        <!-- Page Introduction -->
+        <section id="library-intro">
+
+            <p>DISCOVER. EXPLORE. BUILD.</p>
+
+            <h1>AVENOR API Library</h1>
+
+            <p>
+                Discover a curated collection of APIs across
+                cybersecurity, networking and cloud security.
+                Explore digital tools, understand their capabilities
+                and find the right resources for your projects.
+            </p>
+
+        </section>
+
+
+        <div class="library-toolbar">
+        <!-- Search Section -->
+        <section id="api-search-section"
+                 aria-label="Search APIs">
+
+            <label for="api-search">Search APIs</label>
+
+            <input
+                type="search"
+                id="api-search"
+                name="api-search"
+                placeholder="Search by API name or keyword..."
+            >
+
+        </section>
+
+
+        <!-- Sorting Section -->
+        <section id="sorting-section">
+
+            <label for="api-sort">Sort APIs:</label>
+
+            <select id="api-sort" name="api-sort">
+
+                <option value="default">Default Order</option>
+
+                <option value="az">Name: A to Z</option>
+
+                <option value="za">Name: Z to A</option>
+
+            </select>
+
+        </section>
+
+
+        </div>
+
+        <!-- Category Filters -->
+        <section id="category-filters"
+                 aria-label="Filter APIs by category">
+
+            <h2>Explore Categories</h2>
+
+            <div class="filter-container">
+
+                <button type="button"
+                        class="filter-btn active"
+                        data-category="all"
+                        aria-pressed="true">
+                    All APIs
+                </button>
+
+                <button type="button"
+                        class="filter-btn"
+                        data-category="cybersecurity"
+                        aria-pressed="false">
+                    Cybersecurity
+                </button>
+
+                <button type="button"
+                        class="filter-btn"
+                        data-category="networking"
+                        aria-pressed="false">
+                    Networking
+                </button>
+
+                <button type="button"
+                        class="filter-btn"
+                        data-category="cloud-security"
+                        aria-pressed="false">
+                    Cloud Security
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- API Listings -->
+        <section id="items" aria-labelledby="items-heading">
+
+            <div class="section-heading">
+
+                <p>API DIRECTORY</p>
+
+                <h2 id="items-heading">Explore Available APIs</h2>
+
+                <p>
+                    Browse available tools and discover APIs
+                    that support your digital projects.
+                </p>
+
+            </div>
+
+            <!-- JavaScript dynamically displays API cards here -->
+
+        </section>
+
+
+        <button type="button" id="load-more" class="load-more-button" hidden>Load More APIs</button>
+
+        <!-- Bag Section -->
+        <section id="bag" aria-labelledby="bag-heading">
+
+            <h2 id="bag-heading">Your Selected APIs</h2>
+
+            <p>
+                Review and manage the APIs you have added
+                to your collection.
+            </p>
+
+            <!-- Preserve this container for bag.js -->
+            <div id="bag-contents"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="pg-footer">
+
+        <p>AVENOR | Explore. Understand. Build.</p>
+
+        <p>
+            A cybersecurity and digital intelligence
+            API discovery platform.
+        </p>
+
+        <p>CSCI 1170 | Assignment 2</p>
+
+        <p>&copy; 2026 AVENOR. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
+
