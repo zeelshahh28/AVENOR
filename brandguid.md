@@ -1,7 +1,5 @@
 # Brand Guide
 
-Fill this in before you start styling, and keep it up to date as your design changes.
-
 ## My site
 
 **Category:** Cybersecurity, networking and cloud-security API library.
