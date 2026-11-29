@@ -1,4 +1,4 @@
-# AVENOR — CSCI 1170 Assignment 2
+# AVENOR 
 
 AVENOR is a cybersecurity and digital-intelligence API library. It helps visitors discover APIs related to cybersecurity, networking and cloud security, search the directory, filter by category, and save APIs to a shortlist.
 
