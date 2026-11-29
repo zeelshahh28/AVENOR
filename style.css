@@ -1,0 +1,845 @@
+/* Google Fonts used by the AVENOR brand guide */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* AVENOR - Main CSS */
+/* CSCI 1170 Assignment 2 */
+
+
+/* 1. Basic page styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* Space Grotesk is used for headings and the AVENOR wordmark. */
+h1,
+h2,
+h3,
+#banner > p {
+    font-family: "Space Grotesk", Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cyan);
+}
+
+button {
+    font-family: Inter, Arial, sans-serif;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* 2. Website colours */
+
+:root {
+    --navy: #0B1423;
+    --slate: #17263B;
+    --blue: #2878D0;
+    --cyan: #55C8FF;
+    --white: #F4F7FB;
+
+    --background: #0B1423;
+    --card: #17263B;
+    --text: #F4F7FB;
+    --muted: #B8C4D4;
+    --border: #34445B;
+}
+
+
+/* 3. Header and navigation */
+
+#banner {
+    background-color: var(--card);
+    padding: 18px 5%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+#banner > p {
+    color: var(--cyan);
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+#banner nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+}
+
+/* Hide the menu until the user clicks the menu button */
+
+#banner nav ul {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    padding: 15px;
+}
+
+/* Show the menu when nav-open is added */
+
+#banner nav ul.nav-open {
+    display: flex;
+}
+
+#banner nav a {
+    color: var(--text);
+    font-weight: bold;
+}
+
+#banner nav a:hover {
+    color: var(--cyan);
+}
+
+#banner nav a[aria-current="page"] {
+    color: var(--cyan);
+}
+
+
+/* Theme button */
+
+.theme-toggle {
+    background-color: var(--blue);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.theme-toggle:focus-visible,
+.mobile-menu-button:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 3px;
+}
+
+
+/* 4. MOBILE NAVIGATION */
+
+.mobile-menu-button {
+    display: block;
+    background-color: var(--blue);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+
+/* 5. HOMEPAGE HERO */
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 45px 5%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.hero-content > p:first-child {
+    color: var(--cyan);
+    font-weight: bold;
+}
+
+.hero-image {
+    flex: 1;
+    width: 100%;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    background-color: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+.hero-buttons a:hover {
+    background-color: var(--cyan);
+    color: var(--navy);
+}
+
+.hero-buttons a:last-child {
+    background-color: transparent;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+}
+
+
+/* 6. CATEGORY SECTION */
+
+#categories {
+    padding: 40px 5%;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.section-heading > p:first-child {
+    color: var(--cyan);
+    font-weight: bold;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.category-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.category-card h3 {
+    color: var(--cyan);
+    margin-bottom: 10px;
+}
+
+.category-card p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.category-card a {
+    font-weight: bold;
+}
+
+.category-card:hover {
+    border-color: var(--cyan);
+}
+
+
+/* 7. FEATURED APIs */
+
+#featured-apis {
+    padding: 40px 5%;
+}
+
+#featured-apis .api-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+#featured-apis .api-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+#featured-apis .api-card h3 {
+    color: var(--cyan);
+    margin-bottom: 10px;
+}
+
+#featured-apis .api-card p {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+
+/* 8. API LIBRARY INTRODUCTION */
+
+#library-intro {
+    padding: 40px 5%;
+}
+
+#library-intro h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+#library-intro p {
+    color: var(--muted);
+}
+
+
+/* 9. SEARCH AND FILTERS */
+
+.library-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.library-toolbar #api-search-section,
+.library-toolbar #sorting-section {
+    padding: 15px 5%;
+}
+
+#api-search-section label,
+#sorting-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#api-search,
+#api-sort {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+#api-search::placeholder {
+    color: var(--muted);
+}
+
+#api-search:focus,
+#api-sort:focus {
+    outline: 2px solid var(--cyan);
+}
+
+
+/* Category filters */
+
+#category-filters {
+    padding: 20px 5%;
+}
+
+#category-filters h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.filter-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filter-btn {
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--blue);
+    color: white;
+}
+
+
+/* 10. API DIRECTORY */
+
+#items {
+    padding: 40px 5%;
+}
+
+#items-heading {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+#items .api-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+#items .api-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    padding: 24px;
+    border-radius: 10px;
+    min-width: 0;
+    transition: border-color 0.2s ease;
+}
+
+#items .api-card:hover {
+    border-color: var(--cyan);
+}
+
+#items .api-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+#items .api-card h3 {
+    color: var(--cyan);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+#items .api-card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+#items .api-card a {
+    display: block;
+    margin-top: auto;
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+
+#items .api-card button {
+    display: block;
+    background-color: var(--blue);
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-family: Inter, Arial, sans-serif;
+}
+
+#items .api-card button:hover {
+    background-color: var(--cyan);
+    color: var(--navy);
+}
+
+/* Load More button */
+
+.load-more-button,
+#load-more {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background-color: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#load-more[hidden] {
+    display: none;
+}
+
+
+/* 11. SHORTLIST / BAG */
+
+#bag {
+    margin: 25px 5% 50px;
+    padding: 20px;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+#bag h2 {
+    color: var(--cyan);
+    margin-bottom: 15px;
+}
+
+.bag-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.bag-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.bag-remove {
+    background-color: #B83A3A;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.bag-total {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.bag-empty {
+    color: var(--muted);
+    margin-top: 15px;
+}
+
+
+/* 12. FOOTER */
+
+#pg-footer {
+    background-color: var(--card);
+    border-top: 1px solid var(--border);
+    padding: 30px 5%;
+}
+
+#pg-footer p {
+    color: var(--muted);
+    margin: 8px 0;
+}
+
+#pg-footer p:first-child {
+    color: var(--cyan);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#pg-footer nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    margin: 15px 0;
+}
+
+#pg-footer nav a {
+    color: var(--text);
+}
+
+
+/* 13. DARK THEME */
+
+:root[data-theme="dark"] {
+    --background: #0B1423;
+    --card: #17263B;
+    --text: #F4F7FB;
+    --muted: #B8C4D4;
+    --border: #34445B;
+}
+
+
+/* 14. LIGHT THEME */
+
+:root[data-theme="light"] {
+    --background: #F4F7FB;
+    --card: #FFFFFF;
+    --text: #0B1423;
+    --muted: #536174;
+    --border: #D5DCE5;
+}
+
+
+/* =====================================
+   15. TABLET
+   700px and above
+===================================== */
+
+@media (min-width: 700px) {
+
+    /* Navigation */
+
+    #banner {
+        padding: 20px 6%;
+    }
+
+    #banner nav {
+        width: auto;
+        flex-wrap: nowrap;
+    }
+
+    .mobile-menu-button {
+        display: none;
+    }
+
+    #banner nav ul {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        padding: 0;
+    }
+
+    /* Keep shortlist items horizontal on tablets */
+    .bag-item {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    /* Prevent flexible content from causing horizontal overflow */
+    .shop-page,
+    .library-toolbar,
+    #items,
+    #items .api-container,
+    #category-filters {
+        min-width: 0;
+    }
+
+
+    /* Homepage */
+
+    #hero {
+        flex-direction: row;
+        align-items: center;
+        gap: 40px;
+        padding: 70px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #featured-apis .api-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+
+    /* API Library */
+
+    .shop-page {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 200px;
+        gap: 15px;
+    }
+
+    #library-intro {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Search and sorting */
+
+    .library-toolbar {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        flex-direction: row;
+        align-items: end;
+        gap: 20px;
+    }
+
+    .library-toolbar #api-search-section {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .library-toolbar #sorting-section {
+        width: 220px;
+    }
+
+
+    /* Category filters */
+
+    #category-filters {
+        grid-column: 1 / -1;
+        grid-row: 3;
+    }
+
+    .filter-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+
+    /* API listings */
+
+    #items {
+        grid-column: 1 / -1;
+        grid-row: 4;
+    }
+
+    #items .api-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #load-more {
+        grid-column: 1 / -1;
+        grid-row: 5;
+    }
+
+    #bag {
+        grid-column: 1 / -1;
+        grid-row: 6;
+    }
+
+
+    /* Footer */
+
+    #pg-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #pg-footer nav ul {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+}
+
+
+/* =====================================
+   16. DESKTOP
+   1200px and above
+===================================== */
+
+@media (min-width: 1200px) {
+
+    /* Homepage */
+
+    #hero {
+        padding: 100px 8%;
+        gap: 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 50px;
+    }
+
+    #categories,
+    #featured-apis {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+
+
+    /* API Library */
+
+    .shop-page {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 25px;
+        align-items: start;
+        min-width: 0;
+    }
+
+    #library-intro {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Search and sorting */
+
+    .library-toolbar {
+        grid-column: 2;
+        grid-row: 2;
+        flex-direction: row;
+        align-items: end;
+        gap: 20px;
+    }
+
+    .library-toolbar #api-search-section {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .library-toolbar #sorting-section {
+        width: 200px;
+    }
+
+
+    /* Category sidebar */
+
+    #category-filters {
+        grid-column: 1;
+        grid-row: 2 / 4;
+        padding: 20px;
+        background-color: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+    }
+
+    .filter-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-btn {
+        text-align: left;
+    }
+
+
+    /* API listings */
+
+    #items {
+        grid-column: 2;
+        grid-row: 3;
+    }
+
+    #items .api-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+
+    /* Shortlist */
+
+    #load-more {
+        grid-column: 2;
+        grid-row: 4;
+    }
+
+    #bag {
+        grid-column: 1 / -1;
+        grid-row: 5;
+    }
+
+}
